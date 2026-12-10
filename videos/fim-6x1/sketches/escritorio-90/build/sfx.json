@@ -1,0 +1,32 @@
+[
+ {
+  "t": 1.291,
+  "name": "click",
+  "gain": -6
+ },
+ {
+  "t": 1.977,
+  "name": "click",
+  "gain": -6
+ },
+ {
+  "t": 6.273,
+  "name": "click",
+  "gain": -6
+ },
+ {
+  "t": 9.943,
+  "name": "click",
+  "gain": -6
+ },
+ {
+  "t": 11.059,
+  "name": "ding",
+  "gain": -5
+ },
+ {
+  "t": 14.264,
+  "name": "ding",
+  "gain": -5
+ }
+]

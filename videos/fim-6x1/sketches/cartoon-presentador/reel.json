@@ -1,0 +1,15 @@
+{
+  "style": "canvas2d",
+  "name": "cartoon-presentador",
+  "presenter": false,
+  "chrome": false,
+  "tail": 0.5,
+  "captions": false,
+  "theme": {
+    "accent": "#ff4b3e",
+    "paper": "#3fb8c9",
+    "grain": 0.006
+  },
+  "language": "pt",
+  "format": "cartoon-presentador"
+}

@@ -1,0 +1,37 @@
+[
+ {
+  "t": 0.03,
+  "name": "stamp",
+  "gain": -4
+ },
+ {
+  "t": 1.291,
+  "name": "stamp",
+  "gain": 0
+ },
+ {
+  "t": 6.193,
+  "name": "swoosh",
+  "gain": 0
+ },
+ {
+  "t": 6.233,
+  "name": "pop",
+  "gain": -2
+ },
+ {
+  "t": 7.574,
+  "name": "pop",
+  "gain": -2
+ },
+ {
+  "t": 8.624,
+  "name": "pop",
+  "gain": -2
+ },
+ {
+  "t": 10.083,
+  "name": "pop",
+  "gain": -2
+ }
+]

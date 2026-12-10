@@ -1,0 +1,16 @@
+{
+  "style": "canvas2d",
+  "name": "escritorio-90",
+  "presenter": false,
+  "chrome": false,
+  "tail": 0.35,
+  "captions": false,
+  "theme": {
+    "accent": "#000080",
+    "paper": "#d8d0bc",
+    "ink": "#000000",
+    "grain": 0
+  },
+  "language": "pt",
+  "format": "escritorio-90"
+}

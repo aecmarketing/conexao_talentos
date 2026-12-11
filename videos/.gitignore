@@ -1,0 +1,8 @@
+# render intermediates of the reel tool
+videos/**/build/draft.mp4
+videos/**/build/video.mp4
+videos/**/build/mix.wav
+videos/**/build/sfx.json
+videos/**/out/
+videos/**/stills/
+videos/**/vo_raw/

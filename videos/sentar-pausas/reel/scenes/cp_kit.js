@@ -147,7 +147,7 @@
   const LOOKS = CP.looks = {
     leo: { skin: 'b', hair: 'tuft', hairCol: '#5a3416', top: 'hoodie', topCol: '#ff8a2a', pants: '#2c3e78', shoes: '#ffffff', sole: '#ff4b3e', glasses: false },
     bia: { skin: 'c', hair: 'pony', hairCol: '#2a1a14', top: 'tee', topCol: '#8a5cf6', pants: '#26324f', shoes: '#ffd23f', sole: '#221a33', glasses: false },
-    adv: { skin: 'b', hair: 'swept', hairCol: '#2b1a12', beard: true, top: 'suit', topCol: '#1c2b4a', tie: '#8ec5f2', pants: '#1c2b4a', shoes: '#2a2230', sole: '#15101a', glasses: false },
+    adv: { skin: 'b', hair: 'swept', hairCol: '#2b1a12', beard: false, top: 'suit', topCol: '#1c2b4a', tie: '#8ec5f2', pants: '#1c2b4a', shoes: '#2a2230', sole: '#15101a', glasses: false },
     max: { skin: 'a', hair: 'curls', hairCol: '#c0632a', top: 'tee', topCol: '#2fc46b', pants: '#3a3550', shoes: '#ffffff', sole: '#3a6df0', glasses: true },
   };
   const EXPR = {

@@ -1,0 +1,16 @@
+{
+  "style": "canvas2d",
+  "name": "infografia-flat",
+  "presenter": false,
+  "chrome": false,
+  "tail": 0.4,
+  "captions": false,
+  "theme": {
+    "accent": "#ff6a4d",
+    "paper": "#f5f1e8",
+    "ink": "#1f2a50",
+    "grain": 0.006
+  },
+  "language": "pt",
+  "format": "infografia-flat"
+}

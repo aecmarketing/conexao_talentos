@@ -1,0 +1,16 @@
+{
+  "style": "canvas2d",
+  "name": "cartoon-cenital",
+  "presenter": false,
+  "chrome": false,
+  "tail": 0.3,
+  "captions": false,
+  "theme": {
+    "accent": "#d83a35",
+    "paper": "#2b2030",
+    "ink": "#2a2131",
+    "grain": 0.006
+  },
+  "language": "pt",
+  "format": "cartoon-cenital"
+}

@@ -1,0 +1,32 @@
+[
+ {
+  "t": 0.05,
+  "name": "whoosh",
+  "gain": -6
+ },
+ {
+  "t": 2.018,
+  "name": "pop",
+  "gain": -2
+ },
+ {
+  "t": 6.697,
+  "name": "whoosh",
+  "gain": -4
+ },
+ {
+  "t": 6.927,
+  "name": "swoosh",
+  "gain": -4
+ },
+ {
+  "t": 7.864,
+  "name": "pop",
+  "gain": -4
+ },
+ {
+  "t": 12.718,
+  "name": "pop",
+  "gain": -4
+ }
+]

@@ -1,7 +1,5 @@
-// Format "cartoon-presentador" (cartoon host). Starter skeleton: replace its beats with this script's own show. Everything is cued on words (build/word_index.txt).
-SCENE_FILES = ['scenes/cp_kit.js', 'scenes/inicio.js'];
-let CUT_B = sentenceAfter(Math.max(1.6, frac(0.3))) - 0.08;
-if (!(CUT_B > 1.2 && CUT_B < frac(0.72))) CUT_B = wi(Math.max(1, WORDS.findIndex(w => w.s >= frac(0.45)))) - 0.08;   // short script: cut mid-way
-TIMELINE = () => [['abre', 0], ['lista', CUT_B]];
+// Novelinha "Já gastou o aumento de R$ 122?" · Beto e Carla · cartoon-presentador · 7 scenes cut on the lines.
+SCENE_FILES = ['scenes/cp_kit.js', 'scenes/props.js', 'scenes/show.js'];
+const C1 = wi(42) - 0.1, C2 = wi(115) - 0.1, C3 = wi(161) - 0.1, C4 = wi(167) - 0.1, C5 = wi(221) - 0.1, C6 = wi(239) - 0.1;
+TIMELINE = () => [['gancho', 0], ['calendario', C1], ['reviravolta', C2], ['cade', C3], ['quando', C4], ['pizza', C5], ['fecho', C6]];
 PHRASES = null; READOUT = null;
-cue(CUT_B - 0.15, 'whoosh', -4);

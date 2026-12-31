@@ -1,0 +1,16 @@
+{
+  "style": "canvas2d",
+  "name": "pizarra-blanca",
+  "presenter": false,
+  "chrome": false,
+  "tail": 0.5,
+  "captions": false,
+  "theme": {
+    "accent": "#d42630",
+    "paper": "#f4f6f6",
+    "ink": "#1b1f24",
+    "grain": 0.006
+  },
+  "language": "pt",
+  "format": "pizarra-blanca"
+}
